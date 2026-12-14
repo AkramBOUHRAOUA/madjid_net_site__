@@ -1,20 +1,13 @@
-# madjid_net
+# Madjid Net
 
-## Build Setup
+The website of Madjid Net, a cleaning company offering regular and one-off cleaning for offices and other premises. It's a single page with the company's services, a photo carousel, its Facebook posts, a map and a contact section. The text on the site is in French.
+
+It's built with Nuxt 2 and Vue, styled with Tailwind CSS, and exported as a static site.
+
+## Running it
 
 ```bash
-# install dependencies
-$ yarn install
-
-# serve with hot reload at localhost:3000
-$ yarn dev
-
-# build for production and launch server
-$ yarn build
-$ yarn start
-
-# generate static project
-$ yarn generate
+yarn install
+yarn dev        # http://localhost:3000 with hot reload
+yarn generate   # builds the static site into dist/
 ```
-
-For detailed explanation on how things work, check out [Nuxt.js docs](https://nuxtjs.org).
